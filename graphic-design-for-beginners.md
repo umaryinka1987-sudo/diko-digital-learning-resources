@@ -166,4 +166,14 @@ Diko Digital Academy
 
 Nigeria
 
+Practical Video Lesson
+
+
+Video 1: Introduction to Graphics Design
+
+
+Watch the practical tutorial below:
+
+[▶ Watch Introduction to Graphics Design - Video 1](./INTRODUCTION%20TO%20GRAPHICS%201%20%281%29.mp4)
+
 
